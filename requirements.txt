@@ -1,0 +1,6 @@
+langchain>=0.1.0
+openai>=1.0.0
+requests
+pandas>=2.0.0
+python-dotenv
+tiktoken
